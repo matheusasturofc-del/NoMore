@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NoMore</string>
+    <!-- As duas descrições abaixo também identificam as telas de desativação (veja GuardPolicy). -->
+    <string name="guard_description">Protege o NoMore: pede a sua senha quando alguém tenta desinstalar o app, desligar a VPN ou remover a proteção. Só lê as telas de Configurações e de desinstalação; nada sai do aparelho.</string>
+    <string name="admin_description">Impede que o NoMore seja desinstalado sem a senha. Não apaga dados nem bloqueia a tela.</string>
+    <string name="guard_summary">Pede a senha antes de remover a proteção</string>
+    <string name="admin_disable_warning">Sem esta permissão o NoMore pode ser desinstalado sem senha.</string>
+</resources>
