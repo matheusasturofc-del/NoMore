@@ -36,6 +36,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.DialogProperties
 import com.nomore.app.Settings
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -138,6 +139,8 @@ fun PasswordDialog(message: String, onDismiss: () -> Unit, onSuccess: () -> Unit
 
     AlertDialog(
         onDismissRequest = onDismiss,
+        // O "voltar" que tira a tela perigosa da frente pode chegar atrasado e não deve fechar este pedido.
+        properties = DialogProperties(dismissOnBackPress = false, dismissOnClickOutside = false),
         title = { Text("Digite a senha") },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
